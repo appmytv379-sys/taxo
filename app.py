@@ -31,7 +31,7 @@ CONFIG = {
 
 # Auto-generated API endpoints
 CONFIG['api_url'] = f"{CONFIG['base_domain']}/wefeed-h5api-bff/subject/filter"
-CONFIG['redirect_api'] = "https://api.tollyboxbd.fun/api/dash/redirect"
+CONFIG['redirect_api'] = "https://api.tollyboxbd.fun/api/dash/resolve"
 
 # We use a global requests session to persist cookies naturally (like real browsers)
 session = requests.Session()
