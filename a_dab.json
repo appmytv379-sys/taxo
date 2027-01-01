@@ -22507,5 +22507,43 @@
             "sec-fetch-mode": "cors",
             "sec-fetch-site": "cross-site"
         }
+    },
+    {
+        "id": "968797542433580728",
+        "title": "Surf's Up 2: WaveMania (2017)",
+        "director": "Jeremy Shada",
+        "releaseDate": "2017-01-17",
+        "category": "Hindi dub",
+        "genre": [
+            "Animation",
+            "Adventure",
+            "Comedy"
+        ],
+        "language": "Hindi",
+        "imdbRating": "4.4",
+        "imdbVotes": 3779,
+        "storyline": "No storyline available.",
+        "posterUrl": "https://pbcdnw.aoneroom.com/image/2026/01/27/6b222a0053eac30801289d1dd3895ad7.jpg",
+        "sliderUrl": "https://pbcdnw.aoneroom.com/image/2026/01/27/6b222a0053eac30801289d1dd3895ad7.jpg",
+        "sliderStatus": "on",
+        "streamUrl": "https://api.tollyboxbd.fun/api/dash/resolve?id=968797542433580728&detailPath=surfs-up-2-wavemania-hindi-sY5K91o6z91&se=0&ep=0",
+        "downUrl": "https://api.tollyboxbd.fun/api/dash/resolve?id=968797542433580728&detailPath=surfs-up-2-wavemania-hindi-sY5K91o6z91&se=0&ep=0",
+        "downStatus": "on",
+        "status": "active",
+        "premium": false,
+        "triler": "https://macdn.aoneroom.com/media/vone/2025/07/13/9b59106055654d5c86a474d179154810-ld.mp4",
+        "quality": "HD",
+        "resolution": "HD",
+        "streamType": "dash",
+        "headers": {
+            "referer": "https://themoviebox.xyz/",
+            "origin": "https://themoviebox.xyz",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36",
+            "cookie": "",
+            "sec-ch-ua-platform": "Windows",
+            "sec-fetch-dest": "empty",
+            "sec-fetch-mode": "cors",
+            "sec-fetch-site": "cross-site"
+        }
     }
 ]
